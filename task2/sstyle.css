@@ -1,0 +1,113 @@
+#logo {
+    height: 150px;
+}
+
+h1 {
+    margin-left: 200px;
+    color: rgba(128, 0, 128, 0.811);
+    text-shadow: 5px 5px 2px rgb(212, 181, 191);
+}
+
+body {
+    background-color: beige;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+div {
+    margin-left: 160px;
+    display: flex;
+    gap: 100px;
+}
+
+a {
+    background-color: bisque;
+    text-decoration: none;
+    border-radius: 30px;
+    padding: 10px;
+    text-transform: capitalize;
+}
+
+#links {
+    display: flex;
+    gap: 30px;
+    margin-left: 425px;
+    margin-bottom: 20px;
+}
+
+#form {
+    margin-left: 450px;
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+
+#image {
+    width: 100px;
+}
+
+#a {
+    width: 1000px;
+}
+
+#animals {
+    margin-top: 50px;
+    margin-left: 130px;
+}
+
+#name {
+    width: 300px;
+    border-radius: 20px;
+    border: none;
+    height: 30px;
+}
+
+#email {
+    width: 300px;
+    border-radius: 20px;
+    border: none;
+    height: 30px;
+}
+
+#password {
+    width: 300px;
+    border-radius: 20px;
+    border: none;
+    height: 30px;
+}
+
+#msg {
+    width: 300px;
+    border-radius: 10px;
+    border: none;
+
+}
+
+#list {
+    width: 300px;
+    border-radius: 20px;
+    border: none;
+    height: 30px;
+}
+
+#submit {
+    border: none;
+    border-radius: 30px;
+    height: 30px;
+    width: 60px;
+    background-color: rgb(188, 133, 216);
+    color: white;
+}
+
+#reset {
+    border: none;
+    border-radius: 30px;
+    height: 30px;
+    width: 60px;
+    background-color: rgb(188, 133, 216);
+    color: white;
+}
+
+table {
+    height: 250px;
+    width: 400px;
+    text-align: center;
+}
